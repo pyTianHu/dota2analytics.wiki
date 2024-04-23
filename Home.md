@@ -3,7 +3,7 @@
 3 environments: dev, preprod, prod <br>
 3 database schemas: dot_dev, dot_preprod, dot_prod <br>
 
-##branching strategy
+## branching strategy
 3 main branches: <br>
 ### prod:
 represents production environment. <br>
