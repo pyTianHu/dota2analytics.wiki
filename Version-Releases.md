@@ -14,3 +14,10 @@
 * Create metrics on Gold layer
 * Create data visualization for available metrics on gold layer
 ## Tickets
+
+# v2.0.0
+## Requirements
+
+## Technical Scope (MVP)
+* Create upstream and downstream schema tracking mechanism
+## Tickets
