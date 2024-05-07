@@ -7,8 +7,8 @@ database schemas: dot_dev, dot_preprod, dot_raw_prod <br>
 2 branches: <br>
 ### prod:
 Represents production environment. <br>
-Reflects the state of the code that lives in production.
-Only pushing changes here when there is a version release.
+Reflects the state of the code that lives in production. <br>
+Only pushing changes here when there is a version release. <br>
 See version releases
 ### master:
 Reflects preprod/staging environment. <br>
