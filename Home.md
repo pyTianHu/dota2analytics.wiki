@@ -4,15 +4,12 @@
 database schemas: dot_dev, dot_preprod, dot_raw_prod <br>
 
 ## branching strategy
-3 main branches: <br>
+2 branches: <br>
 ### prod:
-represents production environment. <br>
-reflects the state of the code that lives in production
-### preprod:
-reflects preprod/staging environment. <br>
-used to test changes in a production-like environment
-### dev: 
-active development takes place here.
-
-### feature branches:
-for every ticket, there is a feature branch created. 
+Represents production environment. <br>
+Reflects the state of the code that lives in production.
+Only pushing changes here when there is a version release.
+See version releases
+### master:
+Reflects preprod/staging environment. <br>
+Whatever is pushed here can be released into prod branch.
