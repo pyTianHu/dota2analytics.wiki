@@ -1,4 +1,4 @@
-# v1.0.0
+# v1.0.0 [In Progress]
 ## Requirements
 * Data on matches and heroes => what heroes were used in the current number patch, ranked game type?
 * Most picked heroes in the current number patch, ranked game type (Total count)
@@ -15,7 +15,7 @@
 * Create data visualization for available metrics on gold layer
 ## Tickets
 
-# v2.0.0
+# v2.0.0 [In Planning]
 ## Requirements
 
 ## Technical Scope (MVP)
