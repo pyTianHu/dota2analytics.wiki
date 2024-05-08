@@ -4,24 +4,24 @@
 * Most picked heroes in the current number patch, ranked game type (Total count)
 * Most picked heroes each side (Count per Radiant & Dire) in current number patch, ranked game type
 ## Technical Scope (MVP)
-1. * Set up data ingestion from API source to Raw layer
-2. * Set up data transformation from Raw to Bronze layer <br>
+1. Set up data ingestion from API source to Raw layer
+2. Set up data transformation from Raw to Bronze layer <br>
  - publicmatches fact table<br>
  - heroes dimension table<br>
  - patch dimension table <br>
  - game_mode table <br>
  - lobby_type table <br>
 - Data transformation from Raw to Bronze layer comprises of field selection.
-3. * Set up data transformation from Bronze to Silver layer
+3. Set up data transformation from Bronze to Silver layer
  - Data transformation from Bronze to Silver layer comprises of filtering rows based on criteria,
  - Preparing tables for later JOINs (identify PK's)
  - Creating composite primary keys for partitioning logic
-4. * Set up data transformation from Silver to Gold layer
+4. Set up data transformation from Silver to Gold layer
  - Individual python pipelines to ingest data from silver layer and produce gold layer tables.
  - Gold layer do not represent the format and shape of Silver layer, this layer is completely formulated around the metrics and with the aim of pushing data to the frontend use.
-5. * Create metrics on Gold layer
+5. Create metrics on Gold layer
  - Metrics data is ingested from the gold layer, and persisted in the data visualization solution
-6. * Create data visualization for available metrics on gold layer
+6. Create data visualization for available metrics on gold layer
  - Data visualization tool to use: TBD
 ## Tickets
 
