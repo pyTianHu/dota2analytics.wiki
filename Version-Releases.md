@@ -4,8 +4,8 @@
 * Most picked heroes in the current number patch, ranked game type (Total count)
 * Most picked heroes each side (Count per Radiant & Dire) in current number patch, ranked game type
 * Analysis should include only the following game modes:
- - - All pick
- - Captains mode
+  - All pick
+  - Captains mode
 * Analysis should include only the following lobby types:
  - lobby_type_normal
  - lobby_type_ranked_team_mm
