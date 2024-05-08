@@ -7,10 +7,12 @@
   - All pick
   - Captains mode
 * Analysis should include only the following lobby types:
- - lobby_type_normal
- - lobby_type_ranked_team_mm
- - lobby_type_ranked_solo_mm
- - lobby_type_ranked
+  - lobby_type_normal
+  - lobby_type_ranked_team_mm
+  - lobby_type_ranked_solo_mm
+  - lobby_type_ranked
+* Analysis should include only the following number patches:
+  - 7.35 and above
 ## Technical Scope (MVP)
 1. Set up data ingestion from API source to Raw layer
 2. Set up data transformation from Raw to Bronze layer <br>
