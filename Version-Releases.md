@@ -3,6 +3,14 @@
 * Data on matches and heroes => what heroes were used in the current number patch, ranked game type?
 * Most picked heroes in the current number patch, ranked game type (Total count)
 * Most picked heroes each side (Count per Radiant & Dire) in current number patch, ranked game type
+* Analysis should include only the following game modes:
+ - All pick
+ - Captains mode
+* Analysis should include only the following lobby types:
+ - lobby_type_normal
+ - lobby_type_ranked_team_mm
+ - lobby_type_ranked_solo_mm
+ - lobby_type_ranked
 ## Technical Scope (MVP)
 1. Set up data ingestion from API source to Raw layer
 2. Set up data transformation from Raw to Bronze layer <br>
