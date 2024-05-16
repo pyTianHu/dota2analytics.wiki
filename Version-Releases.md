@@ -1,8 +1,8 @@
 # v1.0.0 [In Progress]
 ## Requirements
-* Data on matches and heroes => what heroes were used in the current number patch, ranked game type?
-* Most picked heroes in the current number patch, ranked game type (Total count)
-* Most picked heroes each side (Count per Radiant & Dire) in current number patch, ranked game type
+* Data on matches and heroes => what heroes were used in the current number patch, normal and ranked game type?
+* Most picked heroes in the current number patch, normal and ranked game type (Total count)
+* Most picked heroes each side (Count per Radiant & Dire) in current number patch, normal and ranked game type
 * Analysis should include only the following game modes:
   - All pick
   - Captains mode
